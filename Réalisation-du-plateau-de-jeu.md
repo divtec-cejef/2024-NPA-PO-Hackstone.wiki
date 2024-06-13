@@ -10,3 +10,8 @@ Pour la réalisation du plateau nous avons demandé aux électroniciens quelle �
 
 
 ![Plateau de jeu avec connections](https://github.com/divtec-cejef/2024-NPA-PO-Hackstone/blob/Master/PLateauConnections.png)
+
+
+# Fonctionnement du plateau 
+Les case deck et cimetière n’on pas de fonctionnalité particulière si ce n’est poser son deck et son cimetière. Pour ce qui est des cases zones de cartes, elles permettent de poser une carte afin de pouvoir soit se défendre, soit attaquer. Pour la zone d’attaque elle permet au hacker d’attaquer les défense de son adversaire, pour cela il faut simplement poser la carte sur la zone, une fois scanner une animation apparaitra à l’écran et attaquera les cartes de l’adversaire. Une fois l’animation terminée la carte peut être soit envoyée au cimetière, soit reposer sur une zone de carte. Pour la zone information sur une carte, elle permettra comme son nom l’indique d’obtenir des informations détaillées sur la carte choisie. Pour finir la carte terminer son tour permettra de passer la main à son adversaire en scannant une carte créer uniquement pour cette fonction.
+
