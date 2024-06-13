@@ -9,4 +9,4 @@ Pour la réalisation du plateau nous avons demandé aux électroniciens quelle �
 ![Plateau de jeu](https://github.com/divtec-cejef/2024-NPA-PO-Hackstone/blob/Master/Plateau.png)
 
 
-![image](https://github.com/divtec-cejef/2024-NPA-PO-Hackstone/assets/118963936/51769328-e270-41f1-b6b7-2393c08c64c0)
+![Plateau de jeu avec connections](https://github.com/divtec-cejef/2024-NPA-PO-Hackstone/blob/Master/PLateauConnections.png)
