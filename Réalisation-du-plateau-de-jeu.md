@@ -1,0 +1,8 @@
+# Réalisation du plateau de jeu
+Le jeu lors des portes ouvertes se jouera en joueur contre ordinateur, pour cela il nous faut un plateau.
+Pour permettre à l’ordinateur de savoir quelle carte est posée sur le plateau, nous avons décider de placer des lecteurs RFID sous les cases jouables. Les cartes auront une puce que les lecteurs pourront détecter et ensuite renvoyer un ID a l’ordinateur. 
+Pour la réalisation du plateau nous avons demandé aux électroniciens quelle était la façon la plus simple pour regrouper les lecteurs et nous en sommes venu à la conclusion qu’un connecteur poser sur l’Arduino serait le plus efficace car un circuit imprimer serait trop compliqué et trop cher à réaliser. Nous avons donc pris un Arduino méga 2560 afin de pouvoir faire fonctionner les 7 lecteurs sur un seul Arduino car un simple Arduino uno ne permettait pas d’en lire 7 à la fois.
+
+**Plateau :**
+
+![image](https://github.com/divtec-cejef/2024-NPA-PO-Hackstone/assets/118963936/51769328-e270-41f1-b6b7-2393c08c64c0)
