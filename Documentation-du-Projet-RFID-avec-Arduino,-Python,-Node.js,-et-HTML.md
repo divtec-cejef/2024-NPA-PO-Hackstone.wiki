@@ -3,7 +3,7 @@
 Ce projet permet de lire des cartes RFID à l'aide d'un lecteur RFID connecté à un Arduino. Les données lues par l'Arduino sont transmises à un script Python via le port série. Le script Python envoie ensuite ces données à un serveur Node.js en utilisant Socket.IO. Le serveur Node.js, à son tour, envoie les données à une application web HTML/CSS/JavaScript qui affiche les informations des cartes scannées. Les informations des cartes sont stockées dans un fichier JSON.
 
 ## Schéma de Fonctionnement
-----
+
 ## Fonctionnement des Composants
 ### Arduino
 L'Arduino est configuré pour lire les données des cartes RFID via un lecteur RFID. Lorsque la carte RFID est scannée, l'Arduino lit l'UID (identifiant unique) de la carte et l'envoie via le port série.
