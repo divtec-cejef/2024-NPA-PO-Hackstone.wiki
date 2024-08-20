@@ -16,7 +16,7 @@ Pour mieux comprendre si notre jeu était facilement compréhensible nous avons 
 * 2 Firewall
 * 2 Mises à jour
 * 2 Authentification à deux facteurs
-* 3 Backup
+* 2 Backup
 * 2 VPN
 * 2 White hat
 * 2 Redondance de données
