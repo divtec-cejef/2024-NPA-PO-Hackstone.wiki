@@ -5,11 +5,11 @@ L’administrateur possède 5 points de vie et l’objectif du hacker sera d’o
 Ce document explique étape par étape la confection du jeu des portes ouvertes 2024 de l’EMT.
 ## Recherche d'idées 
 Tout d’abord nous avons trouvé une idée de jeu et des règles permettant de le rendre jouable et fluide tout en ayant les mêmes chances de gagner peu importe le camp que l’on choisit.
-Pour cela nous avons crée deux decks de cartes distinctes, un pour l’administrateur et un pour le défenseur.
+Pour cela nous avons crée deux decks de cartes distinctes, un pour l’administrateur et un pour le hacker.
 
 # Réalisation des cartes 
 Après avoir décidé des règles ainsi que des decks des deux joueurs, nous avons réalisé des prototypes de cartes, ce qui nous a permis de tester notre jeu entre nous, une fois le gameplay plus ou moins défini, nous avons décidé d’en réaliser un modèle ressemblant à une version finale.
-Pour mieux comprendre si notre jeu était facilement compréhensible nous avons fait jouer des stagiaires, ce qui nous a permis de mieux comprendre comment les gens qui ne connaissait pas le jeu pouvaient s'en sortir.
+Pour savoir si notre jeu était facilement compréhensible nous avons fait jouer des stagiaires, ce qui nous a permis de comprendre comment les gens qui ne connaissait pas le jeu pouvaient s'en sortir.
 ### Deck de l’administrateur : 
 * 3 Antivirus
 * 2 Chiffrements de données
@@ -31,7 +31,6 @@ Pour mieux comprendre si notre jeu était facilement compréhensible nous avons 
 * 3 Pannes réseau
 * 2 Elévations de privilège
 * 3 Bruteforcing
-* 2 Phishing (jouable uniquement par l'ordinateur)
 * 1 Anonymus
 
-Excepter les 2 cartes « phising », chaque carte d’attaque possède une carte qui permet de la défendre (par exemple : les virus sont défendus par les antivirus).
+Chaque carte d’attaque possède une carte qui permet de la défendre (par exemple : les virus sont défendus par les antivirus).
