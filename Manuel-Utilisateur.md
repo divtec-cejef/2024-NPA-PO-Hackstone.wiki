@@ -28,6 +28,7 @@ Pour lancer le programme correctement :
 Pour effectuer des modifications dans le programme :  
 1. Réalisez les modifications souhaitées.  
 2. Lancez les builds des plateaux : cliquez sur la flèche en haut à droite et sélectionnez **"build:plateauAttaque"** et **"build:plateauDefense"**.  
+3. S'ils n'apparaissent pas, référez-vous au paragraphe [lancer le programme depuis un nouvel ordinateur](#lancer-le-programme-depuis-un-nouvel-ordinateur)
 
 ![Choisir build IntelliJ](https://github.com/divtec-cejef/2024-NPA-PO-Hackstone/blob/Master/github/ChoisirLancement.png)
 
@@ -44,7 +45,8 @@ Lorsque les builds sont terminés, une console s'affiche en bas de l’écran. S
 ## Lancer le programme depuis un nouvel ordinateur  
 Pour lancer le programme sur un nouvel ordinateur :  
 1. Modifiez le chemin des builds dans le fichier `package.json`.  
-2. Remplacez **"C:\\Users\\admin\\IdeaProjects"** par votre chemin local jusqu’au dossier `2024-NPA-PO-Hackstone`.  
+2. Remplacez **"C:\\Users\\admin\\IdeaProjects"** par votre chemin local jusqu’au dossier `2024-NPA-PO-Hackstone`.
+3. Lorsque vous essayez de lancer les builds pour la première fois sur un nouvel ordinateur, vous aurez peut être besoin de le faire depuis le fichier package.json, si c'est le cas, une flèche permettant de lancer le build devrait être présente à gauche de la ligne.  
 
 Si vous placez le projet dans `IdeaProjects`, il vous suffit de remplacer **"admin"** par votre nom d’utilisateur.  
 
