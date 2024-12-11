@@ -21,6 +21,7 @@ Pour lancer le programme correctement :
 1. Démarrez l’application **IntelliJ**.  
 2. Une fois dans celle-ci, lancez le fichier `server.js` en cliquant sur la flèche (assurez-vous que le texte à gauche de la flèche indique **"current file"** ou **"server.js"**).  
 
+![Lancer programme IntelliJ](https://github.com/divtec-cejef/2024-NPA-PO-Hackstone/tree/Master/github/lancerProgramme.png)
 ---
 
 ## Modifications  
