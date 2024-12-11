@@ -50,7 +50,7 @@ Pour lancer le programme sur un nouvel ordinateur :
 
 Si vous placez le projet dans `IdeaProjects`, il vous suffit de remplacer **"admin"** par votre nom d’utilisateur.  
 
-![Lancer programme IntelliJ](https://github.com/divtec-cejef/2024-NPA-PO-Hackstone/blob/Master/img_wiki/CheminBuild.png)
+![Changer chemin builds](https://github.com/divtec-cejef/2024-NPA-PO-Hackstone/blob/Master/img_wiki/CheminBuild.png)
 
 
 ---
@@ -60,7 +60,7 @@ Pour lancer le programme PyCharm :
 1. Démarrez l’application.  
 2. Cliquez sur la flèche en haut à droite.  
 
-![Lancer programme IntelliJ](https://github.com/divtec-cejef/2024-NPA-PO-Hackstone/blob/Master/img_wiki/LancerProgPyCharm.png)
+![Lancer programme PyCharm](https://github.com/divtec-cejef/2024-NPA-PO-Hackstone/blob/Master/img_wiki/LancerProgPyCharm.png)
 
 
 Pour l’Arduino, seul ce programme est nécessaire. Le programme permettant de scanner et récupérer les UIDs des puces est déjà intégré dans l’Arduino et se lance automatiquement lors du branchement.  
@@ -73,7 +73,7 @@ Pour afficher le jeu :
 2. Cliquez sur l’icône Google.  
 3. Affichez cette page en plein écran sur le grand écran en appuyant sur **F11**.  
 
-![Lancer programme IntelliJ](https://github.com/divtec-cejef/2024-NPA-PO-Hackstone/blob/Master/img_wiki/LancerPageAccueil.png)
+![Lancer page d'accueil](https://github.com/divtec-cejef/2024-NPA-PO-Hackstone/blob/Master/img_wiki/LancerPageAccueil.png)
 
 Sur un second écran :  
 1. Ouvrez une autre page Google.  
@@ -99,7 +99,7 @@ Si le programme ne démarre pas :
 2. Vérifiez que `server.js` fonctionne sur IntelliJ.  
 3. Assurez-vous que `serial_port` est initialisé à **COM3** et que la prise USB est branchée à l’arrière droite du NUC.  
 
-![Lancer programme IntelliJ](https://github.com/divtec-cejef/2024-NPA-PO-Hackstone/blob/Master/img_wiki/PortNUC.png)
+![Port du NUC](https://github.com/divtec-cejef/2024-NPA-PO-Hackstone/blob/Master/img_wiki/PortNUC.png)
 
 
 **Conseils :**  
