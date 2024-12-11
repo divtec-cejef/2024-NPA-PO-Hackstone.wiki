@@ -21,7 +21,7 @@ Pour lancer le programme correctement :
 1. Démarrez l’application **IntelliJ**.  
 2. Une fois dans celle-ci, lancez le fichier `server.js` en cliquant sur la flèche (assurez-vous que le texte à gauche de la flèche indique **"current file"** ou **"server.js"**).  
 
-![Lancer programme IntelliJ](https://github.com/divtec-cejef/2024-NPA-PO-Hackstone/blob/Master/github/LancerProgramme.png)
+![Lancer programme IntelliJ](https://github.com/divtec-cejef/2024-NPA-PO-Hackstone/blob/Master/img_wiki/LancerProgramme.png)
 ---
 
 ## Modifications  
@@ -30,14 +30,14 @@ Pour effectuer des modifications dans le programme :
 2. Lancez les builds des plateaux : cliquez sur la flèche en haut à droite et sélectionnez **"build:plateauAttaque"** et **"build:plateauDefense"**.  
 3. S'ils n'apparaissent pas, référez-vous au paragraphe [lancer le programme depuis un nouvel ordinateur](#lancer-le-programme-depuis-un-nouvel-ordinateur)
 
-![Choisir build IntelliJ](https://github.com/divtec-cejef/2024-NPA-PO-Hackstone/blob/Master/github/ChoisirLancement.png)
+![Choisir build IntelliJ](https://github.com/divtec-cejef/2024-NPA-PO-Hackstone/blob/Master/img_wiki/ChoisirLancement.png)
 
 **Remarque :**  
 Chaque composant a son propre CSS. Modifier un composant n’affectera pas tous les autres.  
 
 Lorsque les builds sont terminés, une console s'affiche en bas de l’écran. Si tout se passe bien, elle indiquera que l’opération est terminée. En cas de problème, elle affichera : **"Process finished with exit code 1"**, ce qui signifie que le programme n’a pas démarré correctement.  
 
-![Lancer programme IntelliJ](https://github.com/divtec-cejef/2024-NPA-PO-Hackstone/blob/Master/github/ResultatBuild.png)
+![Lancer programme IntelliJ](https://github.com/divtec-cejef/2024-NPA-PO-Hackstone/blob/Master/img_wiki/ResultatBuild.png)
 
 
 ---
@@ -50,7 +50,7 @@ Pour lancer le programme sur un nouvel ordinateur :
 
 Si vous placez le projet dans `IdeaProjects`, il vous suffit de remplacer **"admin"** par votre nom d’utilisateur.  
 
-![Lancer programme IntelliJ](https://github.com/divtec-cejef/2024-NPA-PO-Hackstone/blob/Master/github/CheminBuild.png)
+![Lancer programme IntelliJ](https://github.com/divtec-cejef/2024-NPA-PO-Hackstone/blob/Master/img_wiki/CheminBuild.png)
 
 
 ---
@@ -60,7 +60,7 @@ Pour lancer le programme PyCharm :
 1. Démarrez l’application.  
 2. Cliquez sur la flèche en haut à droite.  
 
-![Lancer programme IntelliJ](https://github.com/divtec-cejef/2024-NPA-PO-Hackstone/blob/Master/github/LancerProgPyCharm.png)
+![Lancer programme IntelliJ](https://github.com/divtec-cejef/2024-NPA-PO-Hackstone/blob/Master/img_wiki/LancerProgPyCharm.png)
 
 
 Pour l’Arduino, seul ce programme est nécessaire. Le programme permettant de scanner et récupérer les UIDs des puces est déjà intégré dans l’Arduino et se lance automatiquement lors du branchement.  
@@ -73,7 +73,7 @@ Pour afficher le jeu :
 2. Cliquez sur l’icône Google.  
 3. Affichez cette page en plein écran sur le grand écran en appuyant sur **F11**.  
 
-![Lancer programme IntelliJ](https://github.com/divtec-cejef/2024-NPA-PO-Hackstone/blob/Master/github/LancerPageAccueil.png)
+![Lancer programme IntelliJ](https://github.com/divtec-cejef/2024-NPA-PO-Hackstone/blob/Master/img_wiki/LancerPageAccueil.png)
 
 Sur un second écran :  
 1. Ouvrez une autre page Google.  
@@ -99,7 +99,7 @@ Si le programme ne démarre pas :
 2. Vérifiez que `server.js` fonctionne sur IntelliJ.  
 3. Assurez-vous que `serial_port` est initialisé à **COM3** et que la prise USB est branchée à l’arrière droite du NUC.  
 
-![Lancer programme IntelliJ](https://github.com/divtec-cejef/2024-NPA-PO-Hackstone/blob/Master/github/PortNUC.png)
+![Lancer programme IntelliJ](https://github.com/divtec-cejef/2024-NPA-PO-Hackstone/blob/Master/img_wiki/PortNUC.png)
 
 
 **Conseils :**  
