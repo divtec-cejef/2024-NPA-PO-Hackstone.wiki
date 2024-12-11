@@ -46,7 +46,7 @@ Lorsque les builds sont terminés, une console s'affiche en bas de l’écran. S
 Pour lancer le programme sur un nouvel ordinateur :  
 1. Modifiez le chemin des builds dans le fichier `package.json`.  
 2. Remplacez **"C:\\Users\\admin\\IdeaProjects"** par votre chemin local jusqu’au dossier `2024-NPA-PO-Hackstone`.
-3. Lorsque vous essayez de lancer les builds pour la première fois sur un nouvel ordinateur, vous aurez peut être besoin de le faire depuis le fichier package.json, si c'est le cas, une flèche permettant de lancer le build devrait être présente à gauche de la ligne.  
+3. Lorsque vous essayez de lancer les builds pour la première fois sur un nouvel ordinateur, vous aurez peut-être besoin de le faire depuis le fichier package.json, si c'est le cas, une flèche permettant de lancer le build devrait être présente à gauche de la ligne.  
 
 Si vous placez le projet dans `IdeaProjects`, il vous suffit de remplacer **"admin"** par votre nom d’utilisateur.  
 
