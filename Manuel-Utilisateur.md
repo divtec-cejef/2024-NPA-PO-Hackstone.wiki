@@ -110,7 +110,7 @@ Si le programme ne démarre pas :
 ---
 
 ## Matériel nécessaire  
-- Un ordinateur fonctionnel  
+- Un ordinateur fonctionnel avec PyCharm et IntelliJ installé 
 - Un plateau de jeu  
 - Un deck de cartes d’attaque et un de défense  
 - Deux écrans  
