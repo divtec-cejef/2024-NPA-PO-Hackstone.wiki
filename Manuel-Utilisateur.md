@@ -6,10 +6,10 @@
 ## Table des matières  
 1. [Matériel nécessaire](#matériel-nécessaire) 
 2. [Lancer le programme IntelliJ](#lancer-le-programme-intellij)  
-3. [Modifications](#modifications)  
-4. [Lancer le programme depuis un nouvel ordinateur](#lancer-le-programme-depuis-un-nouvel-ordinateur)  
-5. [Démarrer le programme PyCharm](#démarrer-le-programme-pycharm)  
-6. [Afficher le jeu sur la page web](#afficher-le-jeu-sur-la-page-web)  
+3. [Lancer le programme depuis un nouvel ordinateur](#lancer-le-programme-depuis-un-nouvel-ordinateur)  
+4. [Démarrer le programme PyCharm](#démarrer-le-programme-pycharm)  
+5. [Afficher le jeu sur la page web](#afficher-le-jeu-sur-la-page-web)  
+6. [Modifications](#modifications)  
 7. [Bugs au lancement](#bugs-au-lancement)  
    - [Build de plateauAttaque, plateauDéfense et informationCarte](#build-de-plateauattaque-plateaudéfense-et-informationcarte)  
    - [Lancement du programme PyCharm](#lancement-du-programme-pycharm)  
@@ -34,23 +34,6 @@ Pour lancer le programme correctement :
 ![Lancer programme IntelliJ](https://github.com/divtec-cejef/2024-NPA-PO-Hackstone/blob/Master/img_wiki/LancerProgramme.png)
 ---
 
-## Modifications  
-Pour effectuer des modifications dans le programme :  
-1. Réalisez les modifications souhaitées.  
-2. Lancez les builds des plateaux : cliquez sur la flèche en haut à droite et sélectionnez **"build:plateauAttaque"** et **"build:plateauDefense"**.  
-3. S'ils n'apparaissent pas, référez-vous au paragraphe [lancer le programme depuis un nouvel ordinateur](#lancer-le-programme-depuis-un-nouvel-ordinateur)
-
-![Choisir build IntelliJ](https://github.com/divtec-cejef/2024-NPA-PO-Hackstone/blob/Master/img_wiki/ChoisirLancement.png)
-
-**Remarque :**  
-Chaque composant a son propre CSS. Modifier un composant n’affectera pas tous les autres.  
-
-Lorsque les builds sont terminés, une console s'affiche en bas de l’écran. Si tout se passe bien, elle indiquera que l’opération est terminée. En cas de problème, elle affichera : **"Process finished with exit code 1"**, ce qui signifie que le programme n’a pas démarré correctement.  
-
-![Lancer programme IntelliJ](https://github.com/divtec-cejef/2024-NPA-PO-Hackstone/blob/Master/img_wiki/ResultatBuild.png)
-
-
----
 
 ## Lancer le programme depuis un nouvel ordinateur  
 Pour lancer le programme sur un nouvel ordinateur :  
@@ -93,6 +76,25 @@ Sur un second écran :
 - Permettez aux visiteurs de choisir leur camp.  
 - Après chaque partie, utilisez le bouton **menu** pour revenir à la page d’accueil.  
 - Si un écran blanc s’affiche après le choix du camp, relancez les builds et réessayez.  
+
+---
+
+
+## Modifications  
+Pour effectuer des modifications dans le programme :  
+1. Réalisez les modifications souhaitées.  
+2. Lancez les builds des plateaux : cliquez sur la flèche en haut à droite et sélectionnez **"build:plateauAttaque"** et **"build:plateauDefense"**.  
+3. S'ils n'apparaissent pas, référez-vous au paragraphe [lancer le programme depuis un nouvel ordinateur](#lancer-le-programme-depuis-un-nouvel-ordinateur)
+
+![Choisir build IntelliJ](https://github.com/divtec-cejef/2024-NPA-PO-Hackstone/blob/Master/img_wiki/ChoisirLancement.png)
+
+**Remarque :**  
+Chaque composant a son propre CSS. Modifier un composant n’affectera pas tous les autres.  
+
+Lorsque les builds sont terminés, une console s'affiche en bas de l’écran. Si tout se passe bien, elle indiquera que l’opération est terminée. En cas de problème, elle affichera : **"Process finished with exit code 1"**, ce qui signifie que le programme n’a pas démarré correctement.  
+
+![Lancer programme IntelliJ](https://github.com/divtec-cejef/2024-NPA-PO-Hackstone/blob/Master/img_wiki/ResultatBuild.png)
+
 
 ---
 
