@@ -4,15 +4,25 @@
 ---
 
 ## Table des matières  
-1. [Lancer le programme IntelliJ](#lancer-le-programme-intellij)  
-2. [Modifications](#modifications)  
-3. [Lancer le programme depuis un nouvel ordinateur](#lancer-le-programme-depuis-un-nouvel-ordinateur)  
-4. [Démarrer le programme PyCharm](#démarrer-le-programme-pycharm)  
-5. [Afficher le jeu sur la page web](#afficher-le-jeu-sur-la-page-web)  
-6. [Bugs au lancement](#bugs-au-lancement)  
+1. [Matériel nécessaire](#matériel-nécessaire) 
+2. [Lancer le programme IntelliJ](#lancer-le-programme-intellij)  
+3. [Modifications](#modifications)  
+4. [Lancer le programme depuis un nouvel ordinateur](#lancer-le-programme-depuis-un-nouvel-ordinateur)  
+5. [Démarrer le programme PyCharm](#démarrer-le-programme-pycharm)  
+6. [Afficher le jeu sur la page web](#afficher-le-jeu-sur-la-page-web)  
+7. [Bugs au lancement](#bugs-au-lancement)  
    - [Build de plateauAttaque, plateauDéfense et informationCarte](#build-de-plateauattaque-plateaudéfense-et-informationcarte)  
    - [Lancement du programme PyCharm](#lancement-du-programme-pycharm)  
-7. [Matériel nécessaire](#matériel-nécessaire)  
+ 
+
+---
+
+
+## Matériel nécessaire  
+- Un ordinateur fonctionnel avec PyCharm et IntelliJ installé 
+- Un plateau de jeu  
+- Un deck de cartes d’attaque et un de défense  
+- Deux écrans  
 
 ---
 
@@ -107,10 +117,5 @@ Si le programme ne démarre pas :
 - Si le programme s’arrête tout seul (ex. à la pause de midi), relancez-le.  
 - Si un lecteur ne fonctionne pas, débranchez et rebranchez l’Arduino, puis relancez le programme.  
 
----
 
-## Matériel nécessaire  
-- Un ordinateur fonctionnel avec PyCharm et IntelliJ installé 
-- Un plateau de jeu  
-- Un deck de cartes d’attaque et un de défense  
-- Deux écrans  
+
