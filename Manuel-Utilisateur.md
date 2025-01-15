@@ -19,7 +19,7 @@
 
 
 ## Matériel nécessaire  
-- Un ordinateur fonctionnel avec PyCharm et IntelliJ installé 
+- Un ordinateur fonctionnel avec PyCharm et IntelliJ installés 
 - Un plateau de jeu  
 - Un deck de cartes d’attaque et un de défense  
 - Deux écrans  
