@@ -5,14 +5,12 @@
 
 ## Table des matières  
 1. [Matériel nécessaire](#matériel-nécessaire) 
-2. [Lancer le programme IntelliJ](#lancer-le-programme-intellij)  
-3. [Lancer le programme depuis un nouvel ordinateur](#lancer-le-programme-depuis-un-nouvel-ordinateur)  
+2. [Lancer le programme depuis un nouvel ordinateur](#lancer-le-programme-depuis-un-nouvel-ordinateur)  
+3. [Lancer le programme IntelliJ](#lancer-le-programme-intellij)  
 4. [Démarrer le programme PyCharm](#démarrer-le-programme-pycharm)  
 5. [Afficher le jeu sur la page web](#afficher-le-jeu-sur-la-page-web)  
 6. [Modifications](#modifications)  
-7. [Bugs au lancement](#bugs-au-lancement)  
-   - [Build de plateauAttaque, plateauDéfense et informationCarte](#build-de-plateauattaque-plateaudéfense-et-informationcarte)  
-   - [Lancement du programme PyCharm](#lancement-du-programme-pycharm)  
+
  
 
 ---
@@ -24,14 +22,7 @@
 - Un deck de cartes d’attaque et un de défense  
 - Deux écrans  
 
----
 
-## Lancer le programme IntelliJ  
-Pour lancer le programme correctement :  
-1. Démarrez l’application **IntelliJ**.  
-2. Une fois dans celle-ci, lancez le fichier `server.js` en cliquant sur la flèche (assurez-vous que le texte à gauche de la flèche indique **"current file"** ou **"server.js"**).  
-
-![Lancer programme IntelliJ](https://github.com/divtec-cejef/2024-NPA-PO-Hackstone/blob/Master/img_wiki/LancerProgramme.png)
 ---
 
 
@@ -48,6 +39,21 @@ Si vous placez le projet dans `IdeaProjects`, il vous suffit de remplacer **"adm
 
 ---
 
+## Lancer le programme IntelliJ  
+Pour lancer le programme correctement :  
+1. Démarrez l’application **IntelliJ**.  
+2. Une fois dans celle-ci, lancez le fichier `server.js` en cliquant sur la flèche (assurez-vous que le texte à gauche de la flèche indique **"current file"** ou **"server.js"**).  
+
+![Lancer programme IntelliJ](https://github.com/divtec-cejef/2024-NPA-PO-Hackstone/blob/Master/img_wiki/LancerProgramme.png)
+
+### Bugs au lancement
+Il se peut que les builds ne fonctionnent pas la première fois que vous les lancez, si tel est le cas :
+1. Essayez des les relancer
+2. Si le problème persiste, vérifier que les chemins dans package.json soient correctes
+3. Si vous avez effectué des modification dans le programme, vérifiez qu'il n'y ait pas d'erreur
+
+---
+
 ## Démarrer le programme PyCharm  
 Pour lancer le programme PyCharm :  
 1. Démarrez l’application.  
@@ -57,6 +63,15 @@ Pour lancer le programme PyCharm :
 
 
 Pour l’Arduino, seul ce programme est nécessaire. Le programme permettant de scanner et récupérer les UIDs des puces est déjà intégré dans l’Arduino et se lance automatiquement lors du branchement.  
+
+### Bugs au lancement 
+Si le programme ne démarre pas :  
+1. Si c’est la première tentative, relancez simplement le programme.  
+2. Vérifiez que `server.js` fonctionne sur IntelliJ.  
+3. Assurez-vous que `serial_port` est initialisé à **COM3** et que la prise USB est branchée à l’arrière droite du NUC.  
+
+![Port du NUC](https://github.com/divtec-cejef/2024-NPA-PO-Hackstone/blob/Master/img_wiki/PortNUC.png)
+
 
 ---
 
@@ -97,22 +112,6 @@ Lorsque les builds sont terminés, une console s'affiche en bas de l’écran. S
 
 
 ---
-
-## Bugs au lancement  
-
-### Build de plateauAttaque, plateauDéfense et informationCarte  
-En cas de problème lors du lancement d’un build :  
-1. Relancez le build.  
-2. Si le problème persiste, vérifiez le code pour identifier d'éventuelles modifications non prévues.  
-
-### Lancement du programme PyCharm  
-Si le programme ne démarre pas :  
-1. Si c’est la première tentative, relancez simplement le programme.  
-2. Vérifiez que `server.js` fonctionne sur IntelliJ.  
-3. Assurez-vous que `serial_port` est initialisé à **COM3** et que la prise USB est branchée à l’arrière droite du NUC.  
-
-![Port du NUC](https://github.com/divtec-cejef/2024-NPA-PO-Hackstone/blob/Master/img_wiki/PortNUC.png)
-
 
 **Conseils :**  
 - Testez une carte à chaque étape pour valider le fonctionnement.  
