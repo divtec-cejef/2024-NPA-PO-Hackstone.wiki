@@ -13,13 +13,14 @@ Le programme Vue.js est séparé en plusieurs parties, une partie server qui va 
 Le dossier public contient l'affichage complet de la page d'accueil et il crée les pages du plateau d'attaque et du plateau de défense.
 
 ### PlateauAttaque et plateauDefense
-Les deux dossier fonctionne de la même manière 
+Les deux dossier fonctionne de la même manière, tous les éléments présent à l'écran sont séparé un par un et ensuite regroupé dans un composant qui va lui aussi être regroupé avec d'autre composant afin de pouvoir tout afficher avec un seul appel dans les fichier PlateauAttaque et PlateauDefense.
+
+Voila les principaux fichiers : 
 1. Case_attaquant et case_defenseur, les fichiers case_attaquant_attaque et case_defenseur_defense permettent de représenter virtuellement les cases physique du plateau de jeu, ils vont s'occuper d'afficher les cartes posé par le joueur et de déclencher des potentiels évènements à l'arrivé de certaine cartes. 
-2. Case séparée
-Les fichiers Case_X_defenseur et Case_X_Attaquant permettent l'affichages des cases, elles possèdent leurs spécificités et ont chacune leurs propre CSS. 
-
-
-
+2. Les fichiers Case_X_defenseur et Case_X_Attaquant permettent l'affichages des cases, elles possèdent leurs spécificités et ont chacune leurs propre CSS. 
+3. PlateauFinalDefenseur et PlateauFinalAttaquant, ils permettent de regrouper toutes les cases nécessaire au jeu afin de n'en faire qu'un seul composant à afficher.
+4. PVDefenseur_defense et PVDefenseur_attaque permettent de gérer l'affichage des boucliers correspondant aux points de vie du défenseur, il possède aussi une méthode permettant de les afficher cassé lorsque le défenseur encaisse une attaque.
+5. TourAttaquant_attaque et TourAttaquant_defense, ils gèrent le nombre de tour restant à l'attaquant mais aussi ils indiquent au joueur à qui est le tour et si c'est le sien, le nombre de cartes à piocher.
 
 
 # Ajouter une nouvelle carte
